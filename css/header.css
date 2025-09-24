@@ -30,7 +30,7 @@
   position: absolute;
   top: 0;
   right: -0.9375rem;
-  background-image: url(../img/pozzolana/corner.svg);
+  background-image: url(../img/corner.svg);
   background-repeat: no-repeat;
   -webkit-background-size: 100% 100%;
   background-size: 100%;
@@ -46,7 +46,7 @@
   position: absolute;
   bottom: -0.9375rem;
   left: 0;
-  background-image: url(../img/pozzolana/corner.svg);
+  background-image: url(../img/corner.svg);
   background-repeat: no-repeat;
   -webkit-background-size: 100% 100%;
   background-size: 100%;

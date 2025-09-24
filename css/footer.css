@@ -1,1 +1,72 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
+.footer {
+  padding-bottom: 1.5rem;
+  padding-top: 1.5rem;
+  letter-spacing: 0.05em;
+  color: var(--light-color)
+}
+
+.footer__block {
+  background-color: var(--footer-color);
+  -webkit-border-radius: 1rem;
+  border-radius: 1rem;
+  padding-bottom: 5.375rem
+}
+
+.footer__logo {
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content
+}
+
+.footer__column_1 {
+  margin-top: 2.75rem
+}
+
+
+.footer__copyright {
+  font-size: .875rem;
+  margin: 1.25rem 0 0;
+  opacity: 0.6;
+}
+
+.footer__documents a {
+  color: #fff;
+  text-decoration: underline;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.25rem;
+  font-weight: normal;
+  font-size: 1rem;
+}
+
+.footer__documents a:last-child {
+  margin: 0
+}
+
+.footer__btn {
+  font-size: .875rem;
+  padding: .75rem 1.5rem;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  min-height: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.footer__btn svg {
+  width: 1.125rem;
+  height: 1rem;
+  margin-left: 0.625rem;
+}
+
+.footer__btn:last-child {
+  margin: 0
+}
+
+.footer__text {
+  font-weight: 400;
+}
+
+.footer__text a {
+color: #FFB901;
+text-decoration: underline;
+}

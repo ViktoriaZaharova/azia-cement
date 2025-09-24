@@ -19,8 +19,8 @@
   background: #fff;
   -webkit-border-radius: 12px;
   border-radius: 12px;
-  -webkit-box-shadow: 0 10px 15px 0 rgba(1, 1, 1, .19);
-  box-shadow: 0 10px 15px 0 rgba(1, 1, 1, .19);
+  -webkit-box-shadow: 0 10px 15px 0 rgba(1, 1, 1, .15);
+  box-shadow: 0 10px 15px 0 rgba(1, 1, 1, .15);
 }
 
 .shop-items .shop-items_item .shop-items-img {
@@ -56,4 +56,31 @@
 .shop-items .shop-items_item .shop-items-tel a {
   color: #000;
   text-decoration: none;
+}
+
+/* faq */
+.faq {
+  margin: 7.5rem 0 6rem;
+}
+
+.faq h2 {
+  margin: 0 0 1.5rem;
+}
+
+
+.pozzolana__item {
+  background-color: #fff;
+  -webkit-border-radius: .5rem;
+  border-radius: .5rem;
+  -webkit-box-shadow: 0.25rem 0.25rem 1.625rem 0px rgba(96, 122, 137, 0.15);
+  box-shadow: 0.25rem 0.25rem 1.625rem 0px rgba(96, 122, 137, 0.15);
+  margin-bottom: 1.5rem
+}
+
+.pozzolana__item:last-child {
+  margin: 0
+}
+
+.pozzolana__text {
+  line-height: 1.25;
 }

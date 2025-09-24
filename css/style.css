@@ -382,6 +382,10 @@ b {
   display: inline-block;
 }
 
+.m-60 {
+  margin-top: 3.75rem;
+  margin-bottom: 3.75rem;
+}
 
 
 .my-ul {
@@ -394,3 +398,88 @@ b {
 }
 
 
+.accordion {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.accordion-item {
+  border: none;
+  background: #fff;
+  margin: 0 0 1.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  width: calc(50% - 1.5rem);
+  box-shadow: 4px 4px 26px 0px rgba(96, 122, 137, .15);
+  padding: 1.5rem;
+  color: #0A2835;
+}
+
+.accordion-item:first-child {
+  border-radius: 0.5rem;
+}
+
+.accordion-item:last-child {
+  margin: 0;
+  border-radius: 0.5rem;
+}
+
+.accordion-button {
+  font-size: 1.125rem;
+  font-family: MADE Evolve Sans;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  background: transparent;
+  padding: 0;
+  border: none;
+  color: #0A2835;
+  text-transform: uppercase;
+}
+
+.accordion-button:focus {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  color: #0A2835;
+}
+
+.accordion-button::after {
+  width: 3.75rem;
+  height: 3.75rem;
+  background: #fff url('../img/plus.svg') no-repeat center;
+  background-size: 1.75rem;
+  border-radius: 50%;
+  border: 1px solid #0A2835;
+  margin: 0 0 0 auto;
+}
+
+.accordion-button:focus:after,
+.accordion-button:not(.collapsed)::after {
+  background: #0A2835 url('../img/minus.svg') no-repeat center;
+  background-size: 1.75rem;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #0A2835;
+  background: transparent;
+  box-shadow: none;
+}
+
+.accordion-item:first-of-type .accordion-button {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+
+
+.accordion-body {
+  padding: 0.5rem 0 0;
+  font-size: 1rem;
+}

@@ -74,4 +74,23 @@
   .name {
     font-size: 1.25rem
   }
+
+  .footer {
+    padding-bottom: 1rem;
+    padding-top: 1rem
+  }
+
+  .footer__block {
+    padding-bottom: 1.5rem
+  }
+
+  .footer__column_1 {
+    margin-top: 1.5rem;
+    -webkit-box-ordinal-group: 4;
+    -webkit-order: 3;
+    -ms-flex-order: 3;
+    order: 3
+  }
+
+ 
 }
