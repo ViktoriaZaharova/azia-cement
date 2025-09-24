@@ -1,0 +1,77 @@
+/*==========  Desktop First  ==========*/
+/* Large Devices, Wide Screens */
+
+@media (max-width: 1399.98px) {
+  html {
+    font-size: -webkit-calc(100vw * (16 / 1400));
+    font-size: calc(100vw * (16 / 1400))
+  }
+}
+
+@media (max-width: 991.98px) {
+  html {
+    font-size: -webkit-calc(100vw * (16 / 768));
+    font-size: calc(100vw * (16 / 768))
+  }
+
+  body {
+    font-size: 1rem
+  }
+
+  .section {
+    padding: 2rem 0
+  }
+
+  .section-m {
+    margin: 2rem 0
+  }
+
+  .section-double {
+    padding: 4rem 0
+  }
+
+  .title-page {
+    font-size: 2.625rem
+  }
+
+  .section-title {
+    font-size: 2.625rem
+  }
+}
+
+@media screen and (max-width: 767.98px) {
+  .shop-items .shop-items_item .shop-items-img img {
+    margin: 0 auto 20px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  html {
+    font-size: -webkit-calc(100vw * (16 / 480));
+    font-size: calc(100vw * (16 / 480))
+  }
+
+  .container {
+    padding: 0 1rem
+  }
+
+  .container-fluid {
+    padding: 0 1rem
+  }
+
+  body {
+    font-size: 1rem
+  }
+
+  .title-page {
+    font-size: 2rem
+  }
+
+  .section-title {
+    font-size: 2rem
+  }
+
+  .name {
+    font-size: 1.25rem
+  }
+}

@@ -1,0 +1,396 @@
+@font-face {
+  font-family: MADE Evolve Sans;
+  font-display: swap;
+  src: url("../fonts/MADEEvolveSans.woff2") format("woff2"), url("../fonts/MADEEvolveSans.woff") format("woff");
+  font-weight: 400;
+  font-style: normal
+}
+
+@font-face {
+  font-family: MADE Evolve Sans;
+  font-display: swap;
+  src: url("../fonts/MADEEvolveSans-Medium.woff2") format("woff2"), url("../fonts/MADEEvolveSans-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal
+}
+
+@font-face {
+  font-family: MADE Evolve Sans;
+  font-display: swap;
+  src: url("../fonts/MADEEvolveSans-Bold.woff2") format("woff2"), url("../fonts/MADEEvolveSans-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal
+}
+
+@font-face {
+  font-family: AG_Benguiat;
+  font-display: swap;
+  src: url("../fonts/agbenguiatcyrboldbold.woff2") format("woff2"), url("../fonts/agbenguiatcyrboldbold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal
+}
+
+:root {
+  --bg-color: #F6F6F6;
+  --accent-color: #FFB901;
+  --footer-color: #019BE1;
+  --text-color: #6C797F;
+  --title-color: #0A2835;
+  --light-color: #fff
+}
+
+* {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box
+}
+
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+html {
+  height: 100%;
+  font-size: -webkit-calc(100vw * (16 / 1920));
+  font-size: calc(100vw * (16 / 1920))
+}
+
+
+body {
+  width: -webkit-calc(100vw - (100vw - 100%));
+  width: calc(100vw - (100vw - 100%));
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.125;
+  letter-spacing: 0.05em;
+  font-family: MADE Evolve Sans;
+  font-weight: 400
+}
+
+body.active {
+  overflow: hidden
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  padding: 0;
+  margin: 0
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0
+}
+
+ol {
+  padding: 0;
+  margin: 0
+}
+
+p {
+  margin: 0
+}
+
+img {
+  max-width: 100%
+}
+
+a {
+  text-decoration: none
+}
+
+input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  outline: none
+}
+
+button {
+  padding: 0;
+  cursor: pointer
+}
+
+textarea {
+  resize: none
+}
+
+.container {
+  max-width: 96rem;
+  padding: 0 1.5rem
+}
+
+.container-fluid {
+  padding: 0 1.5rem
+}
+
+.section {
+  padding: 3.75rem 0
+}
+
+.section-m {
+  margin: 3.75rem 0
+}
+
+.box {
+  position: relative;
+  overflow: hidden;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+  -ms-flex-pack: center;
+  justify-content: center
+}
+
+.box img,
+.box svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  -o-object-fit: cover;
+  object-fit: cover
+}
+
+.title-page {
+  font-size: 4rem;
+  letter-spacing: 0.02em;
+  line-height: 0.93;
+  color: var(--title-color);
+  font-family: AG_Benguiat;
+  font-weight: 700
+}
+
+.section-title {
+  font-size: 3rem;
+  letter-spacing: 0.02em;
+  line-height: 1.125;
+  color: var(--title-color);
+  font-family: AG_Benguiat;
+  font-weight: 700
+}
+
+.section-title span {
+  color: var(--accent-color);
+  text-transform: uppercase
+}
+
+.name {
+  font-size: 1.5rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--title-color);
+  font-family: AG_Benguiat;
+  font-weight: 700
+}
+
+.card-name {
+  font-size: 1.125rem;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  color: var(--title-color);
+  font-family: AG_Benguiat;
+  font-weight: 700
+}
+
+.btn {
+  display: block;
+  background-color: var(--accent-color);
+  color: var(--light-color);
+  -webkit-border-radius: .5rem;
+  border-radius: .5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 1.125rem;
+  padding: 1.125rem 2rem;
+  min-height: 3.25rem;
+  line-height: 0.88;
+  -webkit-transition: 0.3s ease;
+  -o-transition: 0.3s ease;
+  transition: 0.3s ease;
+  border: none;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  font-family: MADE Evolve Sans;
+  font-weight: 700
+}
+
+.btn:hover {
+  background-color: var(--title-color);
+  color: var(--light-color)
+}
+
+.btn:active {
+  background-color: var(--accent-color) !important;
+  color: var(--light-color) !important;
+  border: none !important
+}
+
+
+strong,
+b {
+  font-weight: bold;
+  display: inline-block;
+}
+
+
+
+.my-ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list-dots {
+  list-style-type: disc;
+}
+
+
