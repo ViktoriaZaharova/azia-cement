@@ -149,6 +149,11 @@ height: 10.625rem;
   background: #fff;
 }
 
+.map-line__shops-select {
+  margin-top: 3.75rem;
+  margin-bottom: 1.5rem;
+}
+
 .citys {
   margin-bottom: 20px;
 }

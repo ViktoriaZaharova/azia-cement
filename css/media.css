@@ -55,6 +55,7 @@
   .sales-col_1 {
     padding: 0;
   }
+
   .sales-col_2 {
     order: -1;
   }
@@ -134,7 +135,8 @@
     font-size: 1.25rem;
   }
 
-  h2, .h2 {
+  h2,
+  .h2 {
     font-size: 2rem;
   }
 
@@ -147,8 +149,13 @@
   }
 
   .m-60 {
-        margin-top: 3.75rem;
-        margin-bottom: 2rem;
+    margin-top: 3.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .map-line__shops-select {
+    margin-top: 3.75rem;
+    margin-bottom: 1rem;
   }
 
   .citys {
@@ -184,10 +191,11 @@
   .btn {
     padding: 1.125rem 1rem;
   }
-.footer__btn {
-  padding: 0.75rem 1.5rem;
-}
-  
+
+  .footer__btn {
+    padding: 0.75rem 1.5rem;
+  }
+
 }
 
 @media (max-width: 575.98px) {
@@ -245,12 +253,13 @@
   .shop-items .shop-items_item {
     padding: 20px 12px;
     height: auto !important;
- 
+
   }
 
-  h2, .h2 {
+  h2,
+  .h2 {
     font-size: 2rem;
   }
 
-  
+
 }

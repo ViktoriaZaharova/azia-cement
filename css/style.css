@@ -247,7 +247,7 @@ textarea {
 }
 
 .container {
-  max-width: 96rem;
+  max-width: 98rem;
   padding: 0 1.5rem
 }
 
@@ -292,9 +292,9 @@ textarea {
 }
 
 .title-page {
-  font-size: 4rem;
+  font-size: 3rem;
   letter-spacing: 0.02em;
-  line-height: 0.93;
+  line-height: 1;
   color: var(--title-color);
   font-family: AG_Benguiat;
   font-weight: 700
