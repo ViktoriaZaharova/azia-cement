@@ -105,6 +105,7 @@
 
 .step-card__img img {
   width: 100%;
+  max-height: 100%;
 }
 
 .step-card h3 {
@@ -153,7 +154,7 @@
 }
 
 .shop-items .shop-items_item {
-  margin-bottom: 20px;
+  /* margin-bottom: 20px; */
   padding: 20px;
   background: #fff;
   -webkit-border-radius: 12px;
@@ -164,7 +165,12 @@
 
 .shop-items .shop-items_item .shop-items-img {
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+
+
 
 .shop-items .shop-items_item .shop-items-head {
   margin-bottom: 15px;
@@ -304,6 +310,7 @@
 
 .qr-img img {
   width: 100%;
+  max-height: 100%;
 }
 
 .sales-col_3 h4 {
