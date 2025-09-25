@@ -27,8 +27,9 @@
     <div class="container-fluid">
       <div class="row align-items-center">
         <div class="header__left col-sm-auto col-10 d-flex align-items-center">
-          <div class="header__logo-icon"><img src="img/logo-icon.svg" alt=""></div>
+
           <a href="#" class="header__logo">
+            <span class="header__logo-icon"><img src="img/logo-icon.svg" alt=""></span>
             <img src="img/logo.svg" alt="азия цемент">
           </a>
         </div>
@@ -42,22 +43,106 @@
     </div>
   </header>
 
-  <main class="home">
+  <section class="main-new section-m">
     <div class="container-fluid">
       <div class="row">
         <div class="col-12">
+          <div class="main-new__wrapper w-100">
+            <div class="container">
+              <div class="row align-items-center main-new__content">
+                <div class="col-12 col-lg-6 col-xl-5">
+                  <h1 class="title-page">Купи мешок <br>
+                    цемента и выиграй </h1>
+                  <div class="winnings-sum"><img src="img/number.svg" alt=""></div>
+                  <a href="#" target="_blank" class="footer__btn btn">Зарегистрировать чек<svg width="25" height="21"
+                      viewBox="0 0 25 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_86_897)">
+                        <g clip-path="url(#clip1_86_897)">
+                          <g clip-path="url(#clip2_86_897)">
+                            <path
+                              d="M10.3795 13.301L9.98329 18.8322C10.5505 18.8322 10.7965 18.5903 11.0906 18.3004L13.7514 15.7793L19.2658 19.783C20.2772 20.3408 20.9893 20.0468 21.2625 18.8603L24.8804 2.04891H24.8825C25.2026 0.56525 24.3414 -0.0144529 23.355 0.349426L2.08327 8.42356C0.630881 8.98241 0.652776 9.78524 1.83512 10.1481L7.27349 11.8257L19.9081 3.98821C20.5024 3.59827 21.0435 3.81409 20.5983 4.20403L10.3795 13.3V13.301Z"
+                              fill="white"></path>
+                          </g>
+                        </g>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_86_897">
+                          <rect width="24" height="19.81" fill="white" transform="translate(0.959991 0.245117)"></rect>
+                        </clipPath>
+                        <clipPath id="clip1_86_897">
+                          <rect width="24" height="19.81" fill="white" transform="translate(0.959991 0.245117)"></rect>
+                        </clipPath>
+                        <clipPath id="clip2_86_897">
+                          <rect width="23.9805" height="19.81" fill="white" transform="translate(0.969727 0.245117)">
+                          </rect>
+                        </clipPath>
+                      </defs>
+                    </svg></a>
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7">
+                  <div class="main-new__image"><img src="img/main-image.png" alt=""></div>
+                </div>
+              </div>
 
+              <div class="col-12">
+                <div class="steps-wrapper">
+                  <div class="row ">
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="step-card step-card_1">
+                        <h3>шаг 1</h3>
+                        <div class="step-card__img"><img src="img/step1.png" alt=""></div>
+                        <div class="box-text">
+                          <p>Купи мешок цемента "Азия Цемент"
+                            в любом строительном магазине</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="step-card step-card_1">
+                        <h3>шаг 2</h3>
+                        <div class="step-card__img"><img src="img/step2.png" alt=""></div>
+                        <div class="box-text">
+                          <p>Зарегистрируй чек <br>
+                            в Telegram</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="step-card step-card_1">
+                        <h3>шаг 3</h3>
+                        <div class="step-card__img"><img src="img/step3.png" alt=""></div>
+                        <div class="box-text">
+                          <p>Участвуй в розыгрыше <br>
+                            денежных призов</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <div class="step-card step-card_4">
+                        <h3>шаг 4</h3>
+                        <div class="step-card__img"><img src="img/step4.png" alt=""></div>
+                        <div class="box-text">
+                          <p>Выиграй главный приз</p>
+                          <h3>1 000 000 ₽</h3>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </main>
+  </section>
 
-  <section class="sales">
+  <section class="sales m-120">
     <div class="container">
       <div class="row">
         <div class="sales-col sales-col_1">
-          <h2>Правила 
-участия в акции</h2>
+          <h2 class="title-page">Правила
+            участия в акции</h2>
         </div>
       </div>
     </div>
@@ -483,8 +568,8 @@
             </div>
             <div class="accordion-item">
               <div class="accordion-header">
-                <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                  aria-expanded="false" aria-controls="collapseTwo">
                   Какое максимальное количество баллов участия можно получить?
                 </button>
 

@@ -387,6 +387,10 @@ b {
   margin-bottom: 3.75rem;
 }
 
+.m-120 {
+  margin: 7.5rem 0;
+}
+
 
 .my-ul {
   list-style: none;

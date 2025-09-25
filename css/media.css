@@ -92,5 +92,16 @@
     order: 3
   }
 
+  .main-new {
+        padding: 1rem 0 0 0
+    }
+
+    .main-new__wrapper {
+        background-position-x: -52.9375rem !important;
+        padding-top: 85px;
+        padding-bottom: 30px;
+        min-height: 44.3125rem;
+        height: auto;
+    }
  
 }
