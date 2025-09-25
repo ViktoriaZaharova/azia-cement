@@ -14,15 +14,17 @@
   max-width: 37.75rem;
 }
 
-.main-new .footer__btn {
+.header__btn {
   font-size: 1.125rem;
   line-height: 1rem;
   min-height: 3.375rem;
+  width: fit-content;
 }
 
-.main-new .footer__btn svg {
+.header__btn svg {
   width: auto;
   height: auto;
+  margin-left: 0.75rem;
 }
 
 .main-new__wrapper {
@@ -65,7 +67,8 @@
   color: #0A2835;
 }
 
-.step-card::before, .step-card:after {
+.step-card::before,
+.step-card:after {
   content: '';
   position: absolute;
   z-index: -1;
@@ -108,9 +111,6 @@
   padding: 1rem;
   width: 100%;
   color: #019BE1;
-  font-weight: bold;
-  font-size: 1.5rem;
-  font-family: AG_Benguiat;
 }
 
 .step-card_4 h3 {
@@ -222,4 +222,103 @@
 
 .pozzolana__text {
   line-height: 1.25;
+}
+
+.sales-wrapper {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.sales-col {
+  background: #fff;
+  padding: 3rem;
+  box-shadow: 4px 4px 12px 0px rgba(95, 148, 179. .1);
+  margin: 0 0 1rem 0;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  color: #0A2835;
+}
+
+.sales-col_1 {
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+  border-radius: 0;
+  width: calc(30% - .75rem);
+}
+
+.sales-col_2 {
+  width: calc(37% - .75rem);
+}
+
+.sales-col_3 {
+  width: calc(33% - .75rem);
+}
+
+.sales-col .btn {
+  width: 100%;
+  margin: auto auto 0;
+}
+
+.sales-product-card {
+  width: 100%;
+  margin: auto 0 0;
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  border-radius: 1rem;
+  overflow: hidden;
+  min-height: 26.68rem;
+}
+
+.sales-product-card h4 {
+  color: #fff;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  padding: 1rem 1.25rem;
+}
+
+.sales-product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.qr-img {
+  width: 100%;
+  height: 24.625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 4px 4px 26px 0px rgba(96, 122, 137, .15);
+  padding: 1.5rem;
+  margin: 0.75rem auto 1.125rem;
+  border-radius: 1rem;
+}
+
+.qr-img img {
+  width: 100%;
+}
+
+.sales-col_3 h4 {
+  text-align: center;
+margin: 1.125rem auto;
+}
+
+.sales-col ul {
+  margin: 0 0 1.5rem;
+  color: #6C797F;
+  font-size: 1rem;
+  line-height: 110%;
+  font-weight: normal;
+}
+
+.sales-col ul li {
+  margin: .125rem 0 0;
 }
