@@ -100,11 +100,11 @@
   align-items: center;
   justify-content: center;
   z-index: -1;
-
+height: 10.625rem;
 }
 
 .step-card__img img {
-  width: 100%;
+  width: auto;
   max-height: 100%;
 }
 

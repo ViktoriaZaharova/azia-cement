@@ -410,6 +410,10 @@ fill: #fff
   fill: #0A2835;
 }
 
+.btn-icon {
+  margin-left: 0.75rem;
+}
+
 strong,
 b {
   font-weight: bold;
